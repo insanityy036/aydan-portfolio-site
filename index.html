@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Dr. Aydan Alakperova — dentistry, learning and life beyond the white coat.">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>Dr. Aydan Alakperova | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+:root{--bg:#f7f5ef;--paper:#fbfaf6;--ink:#28342d;--muted:#73796f;--green:#526b58;--green-dark:#304638;--sage:#dfe6dc;--line:#d9ded5;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.75}a{color:inherit;text-decoration:none}button{font:inherit}.site-header{height:88px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(247,245,239,.96);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:15px}.brand-mark{width:39px;height:39px;border:1px solid var(--green);border-radius:50%;display:grid;place-items:center;color:var(--green);font:23px var(--serif)}.main-nav{display:flex;align-items:center;gap:32px;font-size:10px;letter-spacing:1.4px;text-transform:uppercase}.main-nav a{transition:color .2s}.main-nav a:hover,.text-link:hover{color:var(--green)}.nav-contact{border:1px solid #9cae9d;padding:10px 15px}.nav-contact span{margin-left:10px;color:var(--green)}.menu-toggle{display:none;border:0;background:none;padding:8px}.menu-toggle span{display:block;width:23px;height:1px;background:var(--ink);margin:6px}.section-wrap{width:min(1120px,84%);margin:0 auto}.section-pad{padding-top:115px;padding-bottom:115px}.hero{min-height:650px;display:grid;grid-template-columns:1fr .88fr;gap:9%;align-items:center;padding-top:70px;padding-bottom:80px}.eyebrow{font-size:9px;letter-spacing:2.3px;color:var(--green);font-weight:600;text-transform:uppercase;margin:0 0 24px}.eyebrow-line{display:inline-block;width:28px;height:1px;background:var(--green);vertical-align:middle;margin-right:10px}.hero-kicker{font:25px var(--serif);margin:0 0 4px}.hero h1{font:500 clamp(55px,7vw,91px)/.99 var(--serif);letter-spacing:-3px;margin:0 0 24px}.hero h1 em,h2 em{color:var(--green);font-weight:400}.hero-description{font-size:14px;color:var(--muted);max-width:410px;line-height:1.9}.hero-actions{display:flex;align-items:center;gap:27px;margin-top:34px}.button{display:inline-flex;align-items:center;gap:22px;padding:14px 21px;font-size:9px;letter-spacing:1.3px;text-transform:uppercase}.button-dark{background:var(--green-dark);color:white}.button-dark:hover{background:var(--green)}.button-light{background:var(--paper);color:var(--green-dark)}.text-link{font-size:10px;letter-spacing:.8px;border-bottom:1px solid #9eac9d;padding-bottom:7px}.text-link span{margin-left:10px}.hero-note{margin-top:48px;color:var(--muted);font-size:10px;letter-spacing:.5px}.note-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#849b83;margin-right:9px}.hero-visual{position:relative}.hero-image-frame{height:475px;background:#e4e8df;position:relative;overflow:hidden}.hero-image-frame>img,.about-photo>img,.dentistry-image>img,.beyond-image>img{width:100%;height:100%;object-fit:cover;display:block}.placeholder-content{display:none;position:absolute;inset:0;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:25px;color:#657564;background:linear-gradient(145deg,#e8ece4,#d8e1d6)}.image-placeholder .placeholder-content{display:flex}.placeholder-icon{font-size:30px;color:#849a82;margin-bottom:12px}.placeholder-content strong{font:20px var(--serif);font-weight:400}.placeholder-content small{font-size:10px;margin-top:8px;color:#778477}.image-caption{display:flex;justify-content:space-between;margin-top:12px;font-size:8px;letter-spacing:1.5px;color:var(--muted)}.hero-stamp{position:absolute;right:-38px;bottom:38px;width:105px;height:105px;border-radius:50%;background:#e5eadf;color:var(--green);display:grid;place-content:center;text-align:center;font:italic 16px/1.3 var(--serif);transform:rotate(8deg)}.marquee{overflow:hidden;background:var(--green-dark);color:#f3f3eb;padding:17px 0}.marquee-track{display:flex;justify-content:space-around;align-items:center;gap:30px;white-space:nowrap;font-size:9px;letter-spacing:3px}.marquee i{font-style:normal;color:#b9c9b5}.section-heading{max-width:700px}.section-heading h2,.journey h2,.dentistry h2,.beyond h2,.gallery h2,.contact h2{font:400 clamp(42px,5vw,65px)/1.14 var(--serif);letter-spacing:-1.7px;margin:0}.about-grid{display:grid;grid-template-columns:.85fr 1fr;gap:12%;align-items:center;margin-top:55px}.about-photo{height:440px;position:relative;background:#e4e8df}.photo-index{position:absolute;bottom:14px;right:15px;color:white;font-size:9px;letter-spacing:2px;text-shadow:0 1px 5px #333}.about-text .large-copy{font:25px/1.45 var(--serif);color:var(--green-dark);margin:0 0 25px}.about-text>p:not(.large-copy){color:var(--muted);font-size:13px;line-height:2;margin:0 0 17px}.signature{font:italic 29px var(--serif);color:var(--green);margin-top:25px}.signature span{font-size:15px;margin-left:8px}.journey{background:#e9ede5}.journey-top{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:45px}.journey-intro{max-width:290px;color:var(--muted);font-size:12px}.journey-card{display:grid;grid-template-columns:65px 1fr 50px;gap:22px;align-items:center;padding:27px 0;border-top:1px solid #cdd6ca}.journey-card:last-of-type{border-bottom:1px solid #cdd6ca}.journey-number{font:25px var(--serif);color:#91a28f}.card-label{font-size:8px;letter-spacing:2px;color:var(--green);margin:0 0 6px}.journey-card h3{font:22px var(--serif);font-weight:400;margin:0 0 5px}.journey-card p:last-child{font-size:12px;color:var(--muted);margin:0;max-width:700px}.journey-symbol{font-size:24px;color:#91a28f;text-align:right}.edit-note{font-size:10px;color:var(--muted)}.dentistry-grid{display:grid;grid-template-columns:1fr .9fr;gap:12%;align-items:center}.dentistry-copy h2{margin-bottom:25px}.dentistry-copy>p:not(.eyebrow){max-width:420px;color:var(--muted);font-size:13px;line-height:2;margin-bottom:30px}.dentistry-image{height:465px;position:relative;background:#e4e8df}.vertical-caption{position:absolute;right:-30px;top:20px;writing-mode:vertical-rl;font-size:8px;letter-spacing:2px;color:var(--green)}.interest-list{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:75px;padding:20px 0}.interest-list>span{font-size:8px;letter-spacing:2px;color:var(--green)}.interest-list p{font:19px var(--serif);margin:8px 0 0}.interest-list i{font-style:normal;color:#8fa28c;font-size:13px;padding:0 8px}.beyond{background:#e9ede5}.beyond-grid{display:grid;grid-template-columns:.9fr 1fr;gap:12%;align-items:center}.beyond-image{height:430px;position:relative;background:#dce4d9}.beyond-copy h2{margin-bottom:24px}.beyond-copy>p:not(.eyebrow){font-size:13px;color:var(--muted);line-height:2}.small-flourish{display:block;font:italic 15px var(--serif);color:var(--green);margin-top:28px}.gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:45px}.gallery-heading>p{max-width:300px;color:var(--muted);font-size:12px}.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:230px 230px;gap:17px}.gallery-item{border:0;padding:0;position:relative;overflow:hidden;background:#e3e9df;cursor:pointer;min-width:0}.gallery-tall{grid-row:span 2}.gallery-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.gallery-item:hover img{transform:scale(1.04)}.gallery-placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#657564;font:20px var(--serif)}.gallery-placeholder small{font:10px var(--sans);margin-top:7px}.gallery-item.image-placeholder .gallery-placeholder{display:none}.gallery-overlay{position:absolute;bottom:0;left:0;right:0;padding:14px 17px;background:linear-gradient(transparent,rgba(25,40,30,.65));color:white;text-align:left;font-size:10px;letter-spacing:1px;opacity:0;transition:opacity .25s}.gallery-item:hover .gallery-overlay{opacity:1}.contact{background:var(--green-dark);color:#f7f5ef;text-align:center;position:relative;overflow:hidden}.contact-inner{position:relative;padding:25px 0}.contact .eyebrow{color:#c1d0bd}.contact h2{font-size:clamp(48px,6vw,76px)}.contact h2 em{color:#c0d0bb}.contact-inner>p:not(.eyebrow){max-width:470px;margin:25px auto 30px;color:#d0d8cd;font-size:12px}.contact-flower{font-size:45px;color:#a9bca6;margin-top:45px}.site-footer{padding:25px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:9px;color:var(--muted)}.site-footer .brand{color:var(--ink);font-size:13px}.back-top{letter-spacing:1px}.lightbox{position:fixed;inset:0;background:rgba(20,28,22,.92);z-index:50;display:none;align-items:center;justify-content:center;padding:5vw}.lightbox.open{display:flex}.lightbox img{max-width:90vw;max-height:86vh;object-fit:contain}.lightbox-close{position:absolute;top:20px;right:30px;border:0;background:none;color:white;font-size:40px;cursor:pointer}.reveal{opacity:1;transform:none}
+@media(max-width:800px){.site-header{height:72px;padding:0 6%}.menu-toggle{display:block;cursor:pointer}.main-nav{display:none;position:absolute;top:72px;left:0;right:0;padding:22px 7%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:19px}.main-nav.open{display:flex}.section-wrap{width:86%}.section-pad{padding-top:75px;padding-bottom:75px}.hero{grid-template-columns:1fr;gap:48px;padding-top:60px;padding-bottom:75px}.hero h1{font-size:65px}.hero-image-frame{height:420px;width:90%;margin-left:auto}.hero-stamp{right:-15px}.about-grid,.dentistry-grid,.beyond-grid{grid-template-columns:1fr;gap:38px}.about-photo,.beyond-image{height:390px;width:90%}.journey-top,.gallery-heading{display:block}.journey-intro{margin-top:20px}.dentistry-image{height:390px;width:90%;margin-left:auto}.interest-list p{font-size:16px;line-height:2}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:300px 210px 210px}.gallery-tall{grid-row:span 1;grid-column:span 2}.gallery-heading>p{margin-top:20px}.site-footer{flex-wrap:wrap}.site-footer>span{order:3;width:100%}}
+@media(max-width:480px){.hero h1{font-size:55px}.hero-actions{align-items:flex-start;flex-direction:column;gap:20px}.hero-image-frame{height:360px}.marquee-track{justify-content:flex-start;gap:23px;padding-left:20px}.journey-card{grid-template-columns:35px 1fr 25px;gap:12px}.journey-card h3{font-size:19px}.gallery-grid{grid-template-rows:250px 180px 180px;gap:10px}.about-photo,.beyond-image,.dentistry-image{height:330px}.section-heading h2,.journey h2,.dentistry h2,.beyond h2,.gallery h2{font-size:43px}}
+
+</style>
+  <script defer>
+document.addEventListener("DOMContentLoaded",()=>{
+  const menu=document.querySelector(".menu-toggle");
+  const nav=document.querySelector(".main-nav");
+  if(menu&&nav){
+    menu.addEventListener("click",()=>{
+      const open=nav.classList.toggle("open");
+      menu.setAttribute("aria-expanded",String(open));
+      menu.setAttribute("aria-label",open?"Close navigation":"Open navigation");
+    });
+    nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");}));
+  }
+  const year=document.getElementById("year");
+  if(year) year.textContent=new Date().getFullYear();
+  const lightbox=document.querySelector(".lightbox");
+  const lightboxImg=lightbox?.querySelector("img");
+  const close=()=>{if(lightbox){lightbox.classList.remove("open");lightbox.setAttribute("aria-hidden","true");if(lightboxImg)lightboxImg.src="";}};
+  document.querySelectorAll(".gallery-item").forEach(item=>item.addEventListener("click",()=>{
+    const image=item.dataset.full;
+    if(lightbox&&lightboxImg&&image){lightboxImg.src=image;lightbox.classList.add("open");lightbox.setAttribute("aria-hidden","false");}
+  }));
+  lightbox?.querySelector(".lightbox-close")?.addEventListener("click",close);
+  lightbox?.addEventListener("click",e=>{if(e.target===lightbox)close();});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")close();});
+});
+
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Dr. Aydan Alakperova home">
+      <span class="brand-mark">A</span>
+      <span>Dr. Aydan Alakperova</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#journey">My journey</a>
+      <a href="#dentistry">Dentistry</a>
+      <a href="#gallery">Gallery</a>
+      <a class="nav-contact" href="#contact">Say hello <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PERSONAL PORTFOLIO · DENTISTRY & LIFE</p>
+        <p class="hero-kicker">Hello, I'm</p>
+        <h1>Dr. Aydan<br><em>Alakperova</em></h1>
+        <p class="hero-description">A curious mind, a caring heart, and a passion for the art and science of dentistry.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#about">Get to know me <span>↗</span></a>
+          <a class="text-link" href="#gallery">Explore the gallery <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-dot"></span> Always learning. Always growing.</div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-image-frame">
+          <img src="images/portrait.jpg" alt="Portrait of Dr. Aydan Alakperova" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+          <div class="placeholder-content">
+            <span class="placeholder-icon">✳</span>
+            <strong>Your portrait goes here</strong>
+            <small>Add your photo as <code>portrait.jpg</code> in the images folder.</small>
+          </div>
+        </div>
+        <div class="image-caption"><span>01 / A LITTLE INTRODUCTION</span><span>✳</span></div>
+        <div class="hero-stamp" aria-hidden="true">curiosity<br>with care</div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="Dentistry, compassion, curiosity, growth">
+      <div class="marquee-track">
+        <span>DENTISTRY</span><i>✳</i><span>COMPASSION</span><i>✳</i><span>CURIOSITY</span><i>✳</i><span>GROWTH</span><i>✳</i>
+        <span>FAITH</span><i>
+      </div>
+    </div>
+
+    <section class="about section-wrap section-pad" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 — A LITTLE ABOUT ME</p>
+        <h2>More than a title.<br><em>A person in progress.</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <img src="images/about.jpg" alt="Aydan in a professional setting" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+          <div class="placeholder-content">
+            <span class="placeholder-icon">✳</span>
+            <strong>A moment from my world</strong>
+            <small>Add a photo named <code>about.jpg</code>.</small>
+          </div>
+          <span class="photo-index">A / 02</span>
+        </div>
+        <div class="about-text reveal">
+          <p class="large-copy">I believe that a smile is personal and caring for it should be, too.</p>
+          <p>I am Aydan, a dental professional with an interest in thoughtful, patient centred care. I enjoy discovering the science behind dentistry, learning new things and finding meaning in the small details of everyday life.</p>
+          <p>This little corner of the internet brings together my professional interests, experiences and the things that make me who I am.</p>
+          <div class="signature">~ Aydan <span>✳</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey section-pad" id="journey">
+      <div class="section-wrap">
+        <div class="journey-top reveal">
+          <div>
+            <p class="eyebrow">02 — THE JOURNEY</p>
+            <h2>Learning, growing<br><em>and creating my own way...</em></h2>
+          </div>
+          <p class="journey-intro">Every experience adds a new layer to the person and professional which i am becoming.</p>
+        </div>
+        <div class="journey-card reveal">
+          <div class="journey-number">01</div>
+          <div>
+            <p class="card-label">THE FOUNDATION</p>
+            <h3>A fascination with healthcare</h3>
+            <p>My journey in dentistry began with an interest in science, the human body and the possibility of making a meaningful difference in someone's life.</p>
+          </div>
+          <div class="journey-symbol">✳</div>
+        </div>
+        <div class="journey-card reveal">
+          <div class="journey-number">02</div>
+          <div>
+            <p class="card-label">THE PRACTICE</p>
+            <h3>Turning knowledge into care</h3>
+            <p>Through study and practical experience, I am continuing to build the knowledge, patience and attention and i believe these are the most important pillars.</p>
+          </div>
+          <div class="journey-symbol">✳</div>
+        </div>
+        <div class="journey-card reveal">
+          <div class="journey-number">03</div>
+          <div>
+            <p class="card-label">WHAT'S NEXT</p>
+            <h3>A lifelong student</h3>
+            <p>There is always something new to learn. Life is full of lessons and i am grateful to each and every moment in my life because of those events i shaped me who i am today....</p>
+          </div>
+          <div class="journey-symbol">✳</div>
+        </div>
+        <p class="edit-note"></p>
+      </div>
+    </section>
+
+    <section class="dentistry section-wrap section-pad" id="dentistry">
+      <div class="dentistry-grid">
+        <div class="dentistry-copy reveal">
+          <p class="eyebrow">03 — THE PROFESSION AND FUTURE EXPECTATIONS</p>
+          <h2>The science<br>of a smile.<br><em>The art of care...</em></h2>
+          <p>Dentistry brings together precision, creativity and human connection. What inspires me most is the opportunity to combine careful clinical work with empathy and clear communication.</p>
+          <a class="text-link" href="#contact">Connect with me <span>↗</span></a>
+        </div>
+        <div class="dentistry-image reveal">
+          <img src="images/dentistry.jpg" alt="A dental workspace" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+          <div class="placeholder-content">
+            <span class="placeholder-icon">✳</span>
+            <strong>A glimpse into dentistry</strong>
+            <small>Add a photo named <code>dentistry.jpg</code>.</small>
+          </div>
+          <span class="vertical-caption">PRECISION · CURIOSITY · COMPASSION</span>
+        </div>
+      </div>
+      <div class="interest-list reveal">
+        <span>IN THE FUTURE I WANT TO BE</span>
+        <p>A Maxillofacial Surgeon <i>✳</i> A dentist <i>✳</i> A World Traveller <i>✳</i> A Landscape Photographer</p>
+      </div>
+    </section>
+
+    <section class="beyond section-pad">
+      <div class="section-wrap beyond-grid">
+        <div class="beyond-image reveal">
+          <img src="images/beyond.jpg" alt="A personal moment outside the clinic" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+          <div class="placeholder-content">
+            <span class="placeholder-icon">✳</span>
+            <strong>Life beyond the white coat</strong>
+            <small>Add a photo named <code>beyond.jpg</code>.</small>
+          </div>
+        </div>
+        <div class="beyond-copy reveal">
+          <p class="eyebrow">04 — BEYOND THE WHITE COAT</p>
+          <h2>A little room<br>for <em>everything else...</em></h2>
+          <p>There is a whole world beyond a profession. The conversations, people, places, books, music, little adventures and everyday moments all become part of the story.</p>
+          <p>This space is for those fragements of life that doesn't fit into a resume but matter to me a lot....</p>
+          <span class="small-flourish">Stay curious. Stay kind. Drink Coffee and Inshallah everything will be fine<b></b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section-wrap section-pad" id="gallery">
+      <div class="gallery-heading reveal">
+        <div>
+          <p class="eyebrow">05 — THE GALLERY</p>
+          <h2>Little moments,<br><em>beautifully kept.</em></h2>
+        </div>
+        <p>A collection of professional moments, favourite memories and snapshots along the way.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-tall reveal" data-full="images/gallery1.jpg" aria-label="Open gallery photograph one">
+          <img src="images/gallery1.jpg" alt="Aydan portrait one" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+          <span class="gallery-placeholder">PHOTO 01<br><small>Add gallery1.jpg</small></span><span class="gallery-overlay">View photo ↗</span>
+        </button>
+        <button class="gallery-item reveal" data-full="images/gallery2.jpg" aria-label="Open gallery photograph two">
+          <img src="images/gallery2.jpg" alt="Aydan portrait two" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+          <span class="gallery-placeholder">PHOTO 02<br><small>Add gallery2.jpg</small></span><span class="gallery-overlay">View photo ↗</span>
+        </button>
+        <button class="gallery-item reveal" data-full="images/gallery3.jpg" aria-label="Open gallery photograph three">
+          <img src="images/gallery3.jpg" alt="Aydan portrait three" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+          <span class="gallery-placeholder">PHOTO 03<br><small>Add gallery3.jpg</small></span><span class="gallery-overlay">View photo ↗</span>
+        </button>
+        <button class="gallery-item reveal" data-full="images/gallery4.jpg" aria-label="Open gallery photograph four">
+          <img src="images/gallery4.jpg" alt="Aydan portrait four" onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+          <span class="gallery-placeholder">PHOTO 04<br><small>Add gallery4.jpg</small></span><span class="gallery-overlay">View photo ↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="section-wrap contact-inner reveal">
+        <p class="eyebrow">06 — A NOTE TO END ON</p>
+        <h2>Thank you for<br>visiting... <em>by.</em></h2>
+        <p>Every journey is made of little moments. I am always here to stay curious, care deeply and continuing to grow.....</p>
+        <a class="button button-light" href="#home">Back to the beginning ↑</a>
+        <div class="contact-flower">✳</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">A</span><span>Dr. Aydan Alakperova</span></a>
+    <span>Made with care · <span id="year"></span></span>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close photo">×</button>
+    <img src="" alt="Expanded gallery photograph">
+  </div>
+</body>
+</html>
